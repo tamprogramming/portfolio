@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263248;
+  line-height: 1.6;
+}
+
+header {
+  background: #142b4a;
+  color: white;
+  padding: 75px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #c8d8ee;
+  font-size: 18px;
+}
+
+nav {
+  background: white;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+  text-decoration: none;
+  color: #142b4a;
+  margin: 0 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+section {
+  max-width: 900px;
+  margin: 45px auto;
+  padding: 30px;
+}
+
+h2 {
+  color: #142b4a;
+  margin-bottom: 20px;
+  border-left: 5px solid #3182ce;
+  padding-left: 12px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #0000000d;
+}
+
+.card p {
+  margin-bottom: 12px;
+}
+
+.card ul {
+  padding-left: 22px;
+}
+
+.card li {
+  margin-bottom: 8px;
+}
+
+.certificate {
+  text-align: center;
+}
+
+.certificate h3 {
+  margin-bottom: 12px;
+  color: #142b4a;
+}
+
+.certificate p {
+  margin-bottom: 22px;
+  color: #64748b;
+}
+
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+#contact a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#contact a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+footer {
+  background: #142b4a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 13px;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
